@@ -7,6 +7,15 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <script>
+    const password = "dittlösenord123";
+    const enteredPassword = prompt("Ange lösenord för att fortsätta:");
+    if (enteredPassword !== password) {
+      document.body.innerHTML = "<h1 style='text-align: center; margin-top: 50px;'>Åtkomst nekad</h1>";
+      document.body.style.backgroundColor = "#222";
+      document.body.style.color = "#fff";
+    }
+  </script>
   <div class="page-shell">
     <nav class="site-nav">
       <div class="container nav-inner">
@@ -112,11 +121,11 @@
             </article>
             <article class="feature-card-alt">
               <h3>Support</h3>
-              <p>Hj�lp dygnet runt och tydliga kontaktv�gar vid fr�gor.</p>
+              <p>Hjälp dygnet runt och tydliga kontaktvägar vid frågor.</p>
             </article>
             <article class="feature-card-alt">
               <h3>Regler</h3>
-              <p>Klart definierade riktlinjer f�r seriositet och trivsel.</p>
+              <p>Klart definierade riktlinjer för seriös Rollspel och trivsel.</p>
             </article>
           </div>
         </div>
